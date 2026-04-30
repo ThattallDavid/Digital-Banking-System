@@ -80,7 +80,7 @@ Edit `.env`:
 ```env
 PORT=5000
 NODE_ENV=development
-MONGODB_URI=mongodb://localhost:27017/digital_bank
+MONGODB_URI=mongodb://localhost:27017/Bank
 JWT_SECRET=change_this_to_a_strong_random_string
 JWT_EXPIRES_IN=7d
 NIBSS_BASE_URL=https://nibssbyphoenix.onrender.com
